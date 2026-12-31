@@ -1,0 +1,60 @@
+&CONTROL
+    calculation = 'scf'
+    verbosity = 'high'
+    prefix = 'ni3mo_a1'
+    outdir = './out/'
+    pseudo_dir = '/home/node/cloud/precipitate/mix-sssp-prec-pbesol-lib-v2/library/'
+    etot_conv_thr = 4.0e-6
+    forc_conv_thr = 1.0e-3
+/
+
+&SYSTEM
+    ibrav = 0
+    celldm(1) = 8.00487929
+    nat = 8
+    ntyp = 3
+    nspin = 2
+    ecutwfc = 50
+    ecutrho = 500
+    occupations = 'smearing'
+    smearing = 'mp'
+    degauss = 0.01
+    starting_magnetization(1) = 0.0
+    starting_magnetization(2) = 0.0
+    starting_magnetization(3) = 0.0
+/
+
+&ELECTRONS
+    conv_thr = 1.0e-12
+    mixing_beta = 0.1
+/
+
+&IONS
+/
+
+&CELL
+    cell_dofree = 'all'
+/
+
+ATOMIC_SPECIES
+    Ni 58.6934 Ni.nc.pbesol.z_18.oncvpsp4.spms.v1.upf
+    Ti 47.8670 Ti.us.pbesol.z_12.uspp.gbrv.v1.4.upf
+    Mo 95.9600 Mo.paw.pbesol.z_14.atompaw.jth.v1.1-std.upf
+
+ATOMIC_POSITIONS (alat)
+    Ni               0.4791274494        0.8285294133        0.7942025179
+    Ni               0.4791274494        0.8285736648        0.2192736065
+    Ni               0.0000000000        0.1372498351        0.7951011984
+    Ni               0.0000000000        0.1374935054        0.2185807312
+    Ni               0.0000000000        0.6662225160        0.5066209920
+    Ni               0.4791274494        0.3061766098       -0.0673896361
+    Ti               0.4791274494        0.3257438728        0.5068807778
+    Mo               0.0000000000        0.6406339442       -0.0679581353
+
+CELL_PARAMETERS
+   0.958254899   0.000000000   0.000000000
+   0.000000000   1.019355733  -0.000018540
+   0.000000000  -0.000110070   1.148794257
+
+K_POINTS (automatic)
+    6 6 6 0 0 0

@@ -1,0 +1,7 @@
+&DOS
+    prefix = 'ni3mo_a1'
+    outdir = './out/'
+    ngauss = 1
+    degauss = 0.01
+    deltaE = 0.1
+/
